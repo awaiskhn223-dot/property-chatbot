@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What is the price of P001?",
+    "ground_truth": "P001 is priced at 12,500,000 PKR.",
+    "expected_sources": ["P001"],
+    "category": "answerable"
+  },
+  {
+    "question": "What is the size of P002?",
+    "ground_truth": "P002 is 10 Marla.",
+    "expected_sources": ["P002"],
+    "category": "answerable"
+  },
+  {
+    "question": "Which properties in DHA Lahore are 5 Marla plots?",
+    "ground_truth": "P001 (DHA Phase 6, 5 Marla plot, Lahore) is the matching property.",
+    "expected_sources": ["P001"],
+    "category": "answerable"
+  },
+  {
+    "question": "What facilities does P005 have?",
+    "ground_truth": "P005 has Lake, Park, and Golf Course facilities.",
+    "expected_sources": ["P005"],
+    "category": "answerable"
+  },
+  {
+    "question": "What is the booking amount for P003?",
+    "ground_truth": "P003 has a booking amount of 3,700,000 PKR.",
+    "expected_sources": ["P003"],
+    "category": "answerable"
+  },
+  {
+    "question": "Which property has the highest price?",
+    "ground_truth": "P012 is the most expensive at 52,000,000 PKR (DHA Phase 5, Islamabad, 1 Kanal plot).",
+    "expected_sources": ["P012"],
+    "category": "answerable"
+  },
+  {
+    "question": "Which property has the lowest price?",
+    "ground_truth": "P038 is the cheapest at 3,200,000 PKR (Surjani Town, Karachi, 80 Sq Yard plot).",
+    "expected_sources": ["P038"],
+    "category": "answerable"
+  },
+  {
+    "question": "What is the monthly installment for P010?",
+    "ground_truth": "P010 has a monthly installment of 110,000 PKR for 3 years.",
+    "expected_sources": ["P010"],
+    "category": "answerable"
+  },
+  {
+    "question": "Tell me about P020.",
+    "ground_truth": "P020 is a 3 Bed Apartment in E11, Islamabad, priced at 24,000,000 PKR, with Lift, Parking, and Gym facilities.",
+    "expected_sources": ["P020"],
+    "category": "answerable"
+  },
+  {
+    "question": "Which property has a Golf Course facility?",
+    "ground_truth": "P005 (Lake City, Lahore) has a Golf Course facility.",
+    "expected_sources": ["P005"],
+    "category": "answerable"
+  },
+  {
+    "question": "Do you have a 20 Kanal farmhouse in Multan?",
+    "ground_truth": "I do not know.",
+    "expected_sources": [],
+    "category": "unknown"
+  },
+  {
+    "question": "Which property is near NUST University?",
+    "ground_truth": "I do not know.",
+    "expected_sources": [],
+    "category": "unknown"
+  },
+  {
+    "question": "Do you have a property with a swimming pool?",
+    "ground_truth": "I do not know.",
+    "expected_sources": [],
+    "category": "unknown"
+  },
+  {
+    "question": "Show me properties in Multan.",
+    "ground_truth": "I do not know.",
+    "expected_sources": [],
+    "category": "edge_case"
+  },
+  {
+    "question": "What is the price of P099?",
+    "ground_truth": "I do not know.",
+    "expected_sources": [],
+    "category": "edge_case"
+  }
+]
