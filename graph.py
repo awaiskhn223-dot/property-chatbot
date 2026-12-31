@@ -131,10 +131,12 @@ def rewrite_node(state):
         )
     else:
         prompt = (
-            "Rewrite this property search query.\n"
-            "Make it broader.\n"
-            "Remove strict terms like specific area or exact size.\n"
-            "Keep city and property type.\n"
+            "Rewrite this property search query to be broader.\n"
+            "Rules:\n"
+            "- Keep property IDs (like P003, P010) — NEVER remove them.\n"
+            "- Keep city names.\n"
+            "- Remove area names and exact sizes only.\n"
+            "- Do NOT use placeholders like [city] or [property type].\n"
             "Reply with ONLY the rewritten query.\n\n"
             f"Original question: {original_query}"
         )
@@ -158,6 +160,8 @@ def rewrite_node(state):
     state["query"] = new_query
     state["attempts"] = attempts + 1
     return state
+
+
 
 
 def generate_node(state):
@@ -205,9 +209,13 @@ def generate_node(state):
     if not answer:
         answer = "I do not know."
 
+    if "i do not know" in answer.lower():
+        sources = []
+
     state["answer"] = answer
     state["sources"] = sources
     return state
+
 
 
 def refuse_node(state):
