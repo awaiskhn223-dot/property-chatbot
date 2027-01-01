@@ -2,6 +2,7 @@ import json
 import pickle
 
 import chromadb
+import re
 
 # -----------------------------
 # File paths
@@ -13,7 +14,7 @@ COLLECTION_NAME = "properties"
 BM25_PATH = "bm25_index.pkl"
 PROPERTIES_PATH = "properties.jsonl"
 
-# -----------------------------
+# -----------------------------s
 # Step 1: Load ChromaDB
 # -----------------------------
 
@@ -156,11 +157,9 @@ def vector_search_with_city_filter(collection, model, query, city, top_k=5):
 
 
 
-
 def bm25_search_with_city_filter(bm25, ids, metadatas, query, city, top_k=5):
-
     query_lower = query.lower()
-    query_tokens = query_lower.split()
+    query_tokens = re.sub(r"[^\w\s]", " ", query_lower).split()
 
     scores = bm25.get_scores(query_tokens)
 
@@ -194,7 +193,6 @@ def bm25_search_with_city_filter(bm25, ids, metadatas, query, city, top_k=5):
             break
 
     return bm25_ids
-
 
 
 
